@@ -1,8 +1,8 @@
 # Toll — beta builds
 
 Toll is a turn-based card battler in the Element Clash universe. This repository holds only
-the game's Windows builds for beta testers; there is no source code here. Anyone with the link
-can download them.
+the game's Windows and Android builds for beta testers; there is no source code here. Anyone with
+the link can download them.
 
 ## Download and play
 
@@ -22,6 +22,15 @@ Some antivirus programs flag unsigned games the same way, especially one that do
 updates; it is safe to allow it. In Avast: **Menu → Settings → General → Exceptions → Add
 exception**, and add the folder you unzipped Toll into.
 
+### On an Android phone (from 0.6.0)
+
+1. On your phone, open **[Releases](../../releases)** and download the newest **`Toll.apk`**.
+2. Open it to install. Your phone will ask you to allow installs from your browser or files app: allow it.
+3. Open **Toll** and sign in with Google or your email: the same account as on PC.
+
+There is no launcher on a phone: each new build comes as a new `Toll.apk`, installed over the old one. Play
+with the phone held sideways. The report form is in **SETTINGS → SEND A REPORT**.
+
 ## System requirements
 
 | | Minimum |
@@ -30,7 +39,7 @@ exception**, and add the folder you unzipped Toll into.
 | CPU | 64-bit Intel or AMD with SSE4.2 (roughly 2012 or newer) |
 | Graphics | Vulkan support: Intel HD Graphics 500 series or newer, NVIDIA GeForce 600 series or newer, AMD Radeon HD 7000 series or newer, with current drivers |
 | Memory | 4 GB RAM |
-| Storage | 1 GB free (the game takes about 375 MB; an update needs room for a while) |
+| Storage | 1 GB free (the game takes about 400 MB; an update needs room for a while) |
 | Display | 1280 x 720 or larger (the window scales) |
 
 No powerful graphics card is needed: the game is 2D. If it closes at once or shows a graphics
@@ -92,4 +101,7 @@ pop-out cards, the first auras, effect icons in fights, and keyboard play in fig
 stages, location events, the formidable foes and the Bureau Assessment), missions,
 recruitment with test tickets, ascension to level 30 with its materials and the exchange, a
 fighter's file on hold, Lyra's and Duke's attack effects, and smaller updates: from here the
-launcher downloads only what changed. New builds come every two weeks.
+launcher downloads only what changed. Since 0.6.0: Toll on Android phones, story chapters 8 to
+12 (the end of Arc 1's exam), a new look with the menu down the left, a new BAG and EXCHANGE, a
+new battle screen, recruitment reveals, new skill names, boss passives shown in fights, and a
+gift letter in your MAIL. New builds come every two weeks.
