@@ -75,8 +75,10 @@ What Toll keeps:
   kept by Firebase, Google's service, so you can sign in.
 - **Your player name**, so other players see it and no one else can take it.
 - **Your save:** your settings, your characters and their levels, your gold, bag, mail and
-  teams, your story progress, your account level and stamina, your missions, and your
-  recruitment pulls.
+  teams, your story progress, your account level and stamina, your missions, your
+  recruitment pulls, your login bonus days, your shop coins and this week's buys, the drills
+  you have cleared, and the codes you have redeemed (a code keeps only how many times it was
+  claimed, not who claimed it).
 - **Reports** you send with F1: your words, the screen, the game's version, the time, the end
   of the game's log, and a fight's seed.
 
@@ -104,4 +106,7 @@ fighter's file on hold, Lyra's and Duke's attack effects, and smaller updates: f
 launcher downloads only what changed. Since 0.6.0: Toll on Android phones, story chapters 8 to
 12 (the end of Arc 1's exam), a new look with the menu down the left, a new BAG and EXCHANGE, a
 new battle screen, recruitment reveals, new skill names, boss passives shown in fights, and a
-gift letter in your MAIL. New builds come every two weeks.
+gift letter in your MAIL. Since 0.7.0: story chapters 13 to 16, a third formidable foe, the
+Bureau Handbook, a daily login bonus, the SHOP, ten Bureau drills, codes to redeem in MAIL,
+reworked missions and a bigger stamina bar, ROSTER sorting, and smoother scrolling on phones. New
+builds come every two weeks.
