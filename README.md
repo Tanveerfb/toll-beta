@@ -39,7 +39,7 @@ with the phone held sideways. The report form is in **SETTINGS → SEND A REPORT
 | CPU | 64-bit Intel or AMD with SSE4.2 (roughly 2012 or newer) |
 | Graphics | Vulkan support: Intel HD Graphics 500 series or newer, NVIDIA GeForce 600 series or newer, AMD Radeon HD 7000 series or newer, with current drivers |
 | Memory | 4 GB RAM |
-| Storage | 1 GB free (the game takes about 400 MB; an update needs room for a while) |
+| Storage | 1 GB free (the game takes about 460 MB; an update needs room for a while) |
 | Display | 1280 x 720 or larger (the window scales) |
 
 No powerful graphics card is needed: the game is 2D. If it closes at once or shows a graphics
@@ -108,5 +108,8 @@ launcher downloads only what changed. Since 0.6.0: Toll on Android phones, story
 new battle screen, recruitment reveals, new skill names, boss passives shown in fights, and a
 gift letter in your MAIL. Since 0.7.0: story chapters 13 to 16, a third formidable foe, the
 Bureau Handbook, a daily login bonus, the SHOP, ten Bureau drills, codes to redeem in MAIL,
-reworked missions and a bigger stamina bar, ROSTER sorting, and smoother scrolling on phones. New
-builds come every two weeks.
+reworked missions and a bigger stamina bar, ROSTER sorting, and smoother scrolling on phones.
+Since 0.8.0: story chapters 17 to 20 (the end of Arc 1), two more formidable foes, four new
+characters on two limited banners, level 40 and world level 3, daily stages and location events
+at three difficulties, sweeps with Skip Tickets, cheaper replays, a balance pass, and new icons
+in fights. The next big one is 1.0.0, and we're taking our time with it.
