@@ -112,4 +112,6 @@ reworked missions and a bigger stamina bar, ROSTER sorting, and smoother scrolli
 Since 0.8.0: story chapters 17 to 20 (the end of Arc 1), two more formidable foes, four new
 characters on two limited banners, level 40 and world level 3, daily stages and location events
 at three difficulties, sweeps with Skip Tickets, cheaper replays, a balance pass, and new icons
-in fights. The next big one is 1.0.0, and we're taking our time with it.
+in fights. Since 0.8.1: reworked fights against Mustafa and Seris, one look for every banner with a
+summoning animation, both teams' Combat Power as a fight opens, picking who a heal goes to, a
+countdown for AUTO, and an easier EXCHANGE. The next big one is 1.0.0, and we're taking our time with it.
